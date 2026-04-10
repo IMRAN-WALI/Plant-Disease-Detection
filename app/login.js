@@ -32,7 +32,6 @@ export default function Login() {
   const [loading, setLoading] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
 
-  // Clear form jab screen focus ho
   useEffect(() => {
     // Clear previous data
     setEmail("");

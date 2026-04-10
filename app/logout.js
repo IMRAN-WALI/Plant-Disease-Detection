@@ -26,7 +26,7 @@ export default function Logout() {
     try {
       await signOut(auth);
       Alert.alert("Logged Out", "You have been successfully logged out.");
-      router.replace("/login"); // Ya "/" home pe jaana ho toh change kar do
+      router.replace("/login"); 
     } catch (error) {
       Alert.alert("Error", "Failed to logout. Please try again.");
       console.log(error);

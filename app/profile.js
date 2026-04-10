@@ -38,11 +38,9 @@ export default function Profile() {
       if (user) {
         setUserEmail(user.email);
 
-        // Email se pehla part username ke tor par use karo
         const nameFromEmail = user.email.split("@")[0];
         setUserName(nameFromEmail);
       } else {
-        // Agar user login nahi hai to login page pe bhejo
         router.replace("/login");
       }
     } catch (error) {
@@ -52,7 +50,6 @@ export default function Profile() {
     }
   };
 
-  // Har baar jab screen focus ho to data refresh karo
   useFocusEffect(
     useCallback(() => {
       console.log("Profile screen focused - refreshing data");
